@@ -1,0 +1,84 @@
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+	/* Vibrant multi-color gradient background */
+	background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 40%, #fdf2f8 80%, #fef9c3 100%);
+	min-height: 100vh;
+}
+
+/* Small project customizations */
+:root{
+	--brand: 59 130 246; /* rgb for primary-500 */
+	--bg: 248 250 252;
+}
+
+html,body,#root{height:100%}
+body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+body{@apply antialiased bg-[rgb(var(--bg))] text-slate-800}
+
+/* Reusable components */
+.card{@apply bg-white rounded-2xl shadow-sm border p-4}
+
+/* Buttons */
+
+.btn {
+	@apply inline-flex items-center justify-center gap-2 rounded-lg font-semibold select-none shadow-md transition-all duration-200;
+	background: linear-gradient(90deg, #6366f1 0%, #f97316 100%);
+	color: #fff;
+	box-shadow: 0 2px 8px 0 rgba(99,102,241,0.08), 0 1.5px 6px 0 rgba(249,115,22,0.08);
+}
+.btn:hover {
+	filter: brightness(1.08) saturate(1.2);
+	box-shadow: 0 4px 16px 0 rgba(99,102,241,0.12), 0 3px 12px 0 rgba(249,115,22,0.12);
+	transform: translateY(-2px) scale(1.03);
+}
+.btn:active {
+	filter: brightness(0.97);
+	transform: scale(0.98);
+}
+.btn-primary {
+	@apply px-5 py-2;
+	background: linear-gradient(90deg, #6366f1 0%, #f97316 100%);
+	color: #fff;
+	border: none;
+}
+.btn-primary:hover {
+	background: linear-gradient(90deg, #4f46e5 0%, #ea580c 100%);
+}
+.btn-ghost {
+	@apply px-4 py-2 border;
+	background: #fff;
+	color: #6366f1;
+	border-color: #e0e7ff;
+	box-shadow: 0 1px 4px 0 rgba(99,102,241,0.04);
+}
+.btn-ghost:hover {
+	background: #f8fafc;
+	color: #f97316;
+	border-color: #f97316;
+}
+
+/* Small UI helpers */
+.muted{color:rgba(100,116,139,1)}
+.snippet:hover{background:#f8fafc}
+
+/* Progress bar helper */
+.progress-track{@apply w-full bg-slate-100 rounded-full h-3 overflow-hidden}
+.progress-fill{@apply h-3 rounded-full transition-all bg-gradient-to-r from-primary-500 to-accent2-400}
+
+/* Colorful adjustments using Tailwind theme */
+.hero {
+	@apply bg-hero-gradient rounded-3xl p-6 mb-6;
+}
+
+.card-strong{@apply bg-white/95 ring-1 ring-slate-100 shadow-lg}
+
+.snippet{ @apply p-3 rounded-md border hover:shadow-sm }
+
+
