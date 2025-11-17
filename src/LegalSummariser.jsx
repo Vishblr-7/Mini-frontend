@@ -243,11 +243,11 @@ export default function LegalSummariser() {
   return (
     <div className="min-h-screen bg-slate-50 py-12 px-4">
       <div className="max-w-6xl mx-auto">
-        <header className="flex items-center justify-between mb-8 hero">
+        <header className="flex items-center justify-between mb-8 hero bg-white/80 backdrop-blur-sm rounded-lg p-4">
           <div>
             <div className="flex items-center gap-3">
               <div className="px-3 py-1 rounded-full bg-primary-50 text-primary-700 text-sm font-semibold"></div>
-              <h1 className="text-3xl font-extrabold text-slate-900 bg-clip-text text-transparent bg-gradient-to-r from-primary-700 to-accent-500">Legal Judgment Summariser</h1>
+              <h1 className="text-3xl font-extrabold text-slate-800">Legal Judgment Summariser</h1>
             </div>
           </div>
           <div>
